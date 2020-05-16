@@ -9,3 +9,6 @@ This is something I figure out but haven't test the logic yet
 6. var advancedTen = 10 randomly chosen exercise from _advancedDict_ and sorted not to work the same muscle group one after the other
 
 7. At the end of exercise, if user press repeat circuit, it'll generate new 4, 5, 6.
+
+**TODO**
+Single sided workout which means you'll need to do left side and right side, need to be paired one after the other, so if you do a left sided plank @ 30 sec, it needs to be followed up by right sided plank @ 30 sec, it will count as 2 exercise
